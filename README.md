@@ -28,9 +28,3 @@ This project walks through exploratory data analysis, feature correlation inspec
 - **Visualization:** `matplotlib`, `seaborn`
 - **Modeling & Evaluation:** `scikit-learn`, `xgboost`
 
-## Project Structure
-
-```text
-house-price-prediction/
-├── README.md
-└── house_price_prediction.ipynb
